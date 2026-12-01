@@ -23,7 +23,7 @@
   "devDependencies": {
     "@react-three/drei": "^10.0.7",
     "@react-three/fiber": "^9.1.2",
-    "@types/node": "^22.19.0",
+    "@types/node": "^22.20.7",
     "@types/react": "^19.1.2",
     "@types/react-dom": "^19.1.2",
     "@types/three": "^0.187.0",
