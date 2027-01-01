@@ -78,10 +78,10 @@
   "devDependencies": {
     "@react-three/drei": "^10.0.7",
     "@react-three/fiber": "^9.1.2",
-    "@types/react": "^19.1.2",
-    "@types/three": "^0.187.0",
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.188.0",
     "react": "^19.1.0",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "engines": {
     "node": ">=22"
